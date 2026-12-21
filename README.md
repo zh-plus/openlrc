@@ -18,6 +18,12 @@ into `.lrc` subtitles with LLMs such as
 - **Lean translation mode** for token-efficient translation with mixed-model support (e.g. cheap MT model + larger CR model).
 - Check [here](#how-it-works) for an overview of the architecture.
 
+## Try Online (No GPU or API Key for Transcription)
+
+[![Try Open-Lyrics: Audio to LRC Subtitles on Socialistic](https://socialistic.ai/api/embed/openlrc-56415f?lang=en)](https://socialistic.ai/en/skill/openlrc-56415f?utm_source=github&utm_medium=readme&utm_campaign=20261209-audio-transcription&utm_content=badge)
+
+Upload a short audio or video file to [run Open-Lyrics online and export timed .lrc/.srt subtitles](https://socialistic.ai/en/skill/openlrc-56415f?utm_source=github&utm_medium=readme&utm_campaign=20261209-audio-transcription&utm_content=hyperlink) on CPU CTranslate2 with loudness normalization and optional noise suppression. Transcription-only runs (`skip_trans=True`) need no API key; LLM translation requires a provider key or OpenAI-compatible endpoint (pin an explicit model rather than relying on the retiring `gpt-4.1-nano` default). Long recordings run faster with local CUDA below.
+
 ## Installation ⚙️
 
 1. Install [CUDA](https://developer.nvidia.com/cuda-toolkit) and [cuDNN](https://developer.nvidia.com/cudnn) according
